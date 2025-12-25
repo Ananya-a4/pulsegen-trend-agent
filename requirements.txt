@@ -1,0 +1,7 @@
+pandas
+numpy
+google-play-scraper
+sentence-transformers
+scikit-learn
+tqdm
+python-dateutil
